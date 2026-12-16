@@ -4,6 +4,7 @@ type: software
 title: "qudit-stabilizer-lean: Pure-kernel Lean 4 formalization of qudit stabilizer entropy cones and Fano-plane erasure-code rigidity"
 version: "1.0.0"
 date-released: 2026-12-15
+doi: "10.5281/zenodo.25266178"
 authors:
   - family-names: Cao
     given-names: Ruifeng

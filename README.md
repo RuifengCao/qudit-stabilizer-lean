@@ -1,11 +1,14 @@
 # qudit-stabilizer-lean (`M1Lean`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25266178.svg)](https://doi.org/10.5281/zenodo.25266178)
+
 Machine-checked, pure-kernel Lean 4 formalization accompanying the paper:
 
 > **Arithmetic of qudit dimensions governs erasure correction on the Fano plane and stabilizer-state entanglement**  
 > Xidan Song and Ruifeng Cao  
 > Preprint: [arXiv:2610.18905](https://arxiv.org/abs/2610.18905) (`v2`, DOI: [10.48550/arXiv.2610.18905](https://doi.org/10.48550/arXiv.2610.18905))  
-> Companion data & exact certificate archive: [RuifengCao/quantum-linear-rank-cone](https://github.com/RuifengCao/quantum-linear-rank-cone) (Release `R48`, Zenodo DOI: [10.5281/zenodo.23841282](https://doi.org/10.5281/zenodo.23841282))
+> Companion data & exact certificate archive: [RuifengCao/quantum-linear-rank-cone](https://github.com/RuifengCao/quantum-linear-rank-cone) (Release `R48`, Zenodo DOI: [10.5281/zenodo.23841282](https://doi.org/10.5281/zenodo.23841282))  
+> Zenodo archival deposit (this formalization, Release `v1.0.0`): [10.5281/zenodo.25266178](https://doi.org/10.5281/zenodo.25266178) (all-versions concept DOI: [10.5281/zenodo.25266177](https://doi.org/10.5281/zenodo.25266177))
 
 ## Verification Guarantees
 
@@ -78,6 +81,16 @@ If you use this formalization, please cite both the paper and this repository (s
   archivePrefix = {arXiv},
   primaryClass  = {quant-ph},
   doi           = {10.48550/arXiv.2610.18905}
+}
+
+@software{CaoSong2026M1Lean,
+  author    = {Ruifeng Cao and Xidan Song},
+  title     = {qudit-stabilizer-lean: Pure-kernel Lean 4 formalization of qudit stabilizer entropy cones and Fano-plane erasure-code rigidity},
+  version   = {v1.0.0},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25266178},
+  url       = {https://github.com/RuifengCao/qudit-stabilizer-lean}
 }
 ```
 
