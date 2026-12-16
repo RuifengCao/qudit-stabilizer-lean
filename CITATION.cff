@@ -1,0 +1,69 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it alongside the accompanying paper as below."
+type: software
+title: "qudit-stabilizer-lean: Pure-kernel Lean 4 formalization of qudit stabilizer entropy cones and Fano-plane erasure-code rigidity"
+version: "1.0.0"
+date-released: 2026-12-15
+authors:
+  - family-names: Cao
+    given-names: Ruifeng
+    affiliation: "School of Engineering, The University of Manchester"
+    orcid: "https://orcid.org/0000-0001-9077-9561"
+  - family-names: Song
+    given-names: Xidan
+    affiliation: "School of Computer Science, Wuhan University"
+    orcid: "https://orcid.org/0000-0003-2612-6296"
+repository-code: "https://github.com/RuifengCao/qudit-stabilizer-lean"
+license: MIT
+abstract: >-
+  Self-contained, pure-kernel Lean 4 (v4.36.0 + Mathlib v4.36.0) formalization
+  (M1Lean; 31 Lean files, 54,605 lines, 63 audited headline theorems, zero sorry,
+  zero custom axioms, zero native_decide) of all main and supplementary theorems
+  in "Arithmetic of qudit dimensions governs erasure correction on the Fano plane
+  and stabilizer-state entanglement" by X. Song and R. Cao (arXiv:2610.18905v2).
+  Covers the subgroup-CSS dictionary, five-party stabilizer entropy cone separation,
+  four-party collapse, divisibility poset and powers-of-two chain, 1,020 forcing
+  certificates, finite-dimensional von Neumann strong subadditivity and flat-middle
+  equality factorization, four-party GHZ entropic rigidity, general prime-power
+  Weyl-symplectic operator rigidity, Theorem 1 (Fano and non-Fano erasure-code
+  and ideal QSS rigidity), and Corollary 1 (local-unitary uniqueness of Steane's
+  [[7, 1, 3]] code).
+keywords:
+  - lean4
+  - formal-verification
+  - stabilizer-states
+  - entropy-cones
+  - quantum-error-correction
+  - fano-plane
+  - quantum-secret-sharing
+references:
+  - type: article
+    title: "Arithmetic of qudit dimensions governs erasure correction on the Fano plane and stabilizer-state entanglement"
+    authors:
+      - family-names: Song
+        given-names: Xidan
+      - family-names: Cao
+        given-names: Ruifeng
+    year: 2026
+    url: "https://arxiv.org/abs/2610.18905"
+    identifiers:
+      - type: other
+        value: "arXiv:2610.18905v2"
+        description: "arXiv preprint, revised version (31 October 2026)"
+      - type: doi
+        value: "10.48550/arXiv.2610.18905"
+        description: "DOI of the arXiv record"
+  - type: software
+    title: "quantum-linear-rank-cone: Data, certificates and code for stabilizer entropy cones"
+    authors:
+      - family-names: Cao
+        given-names: Ruifeng
+      - family-names: Song
+        given-names: Xidan
+    year: 2026
+    version: R48
+    repository-code: "https://github.com/RuifengCao/quantum-linear-rank-cone"
+    identifiers:
+      - type: doi
+        value: "10.5281/zenodo.23841282"
+        description: "Zenodo archival deposit for release R48"

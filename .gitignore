@@ -1,0 +1,6 @@
+.lake/
+build/
+__pycache__/
+*.py[cod]
+*.tar.gz
+*.zip
